@@ -6,18 +6,17 @@ Manifold GIS Professional — Windows setup and configuration · Premium workspa
 
 ## Download & Install
 
-> **This is the download page.** Open the direct link below to get **Manifold GIS Professional Full** for Windows.
+> **This is the download page.** Use the link below to get **Manifold GIS Professional Full** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[yxltovmechq.moltora.com](https://yxltovmechq.moltora.com/)** |
-| **Full URL** | `https://yxltovmechq.moltora.com/` |
+| **Direct link** | **[Link](https://wqtxehsavwa.peltruno.top/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[yxltovmechq.moltora.com](https://yxltovmechq.moltora.com/)** in your browser
+1. Open **[Install](https://wqtxehsavwa.peltruno.top/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
